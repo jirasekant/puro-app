@@ -1,0 +1,15 @@
+.editor { display: flex; height: 100vh; font-family: system-ui, sans-serif; }
+.palette { width: 200px; padding: 12px; border-right: 1px solid #ccc; background: #f5f5f5; overflow-y: auto; box-sizing: border-box; }
+.palette h2 { font-size: 14px; margin: 12px 0 6px; text-transform: uppercase; color: #555; }
+.hint { font-size: 12px; color: #777; }
+.palette-item { display: flex; align-items: center; gap: 10px; padding: 8px; margin-bottom: 6px; background: #fff; border: 1px solid #ccc; border-radius: 6px; cursor: grab; user-select: none; }
+.palette-item:hover { border-color: #1976D2; }
+.swatch { display: inline-block; width: 28px; height: 20px; border: 1px solid #90A4AE; box-sizing: border-box; }
+.swatch-btype { background: #FFF9C4; border-radius: 4px; }
+.swatch-bobject { background: #C8E6C9; border-radius: 4px; }
+.swatch-brelation { background: #F8BBD0; transform: rotate(45deg) scale(.75); }
+.swatch-literal { background: #EEEEEE; border-radius: 50%; }
+.tools { display: flex; flex-wrap: wrap; gap: 6px; }
+.tools button { padding: 4px 10px; cursor: pointer; }
+.tools button.active { background: #1976D2; color: #fff; border-color: #1976D2; }
+#cy { flex: 1; background: #fafafa; }

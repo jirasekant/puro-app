@@ -1,0 +1,39 @@
+{block content}
+	<div class="editor">
+		<aside class="palette">
+			<h2>Palette</h2>
+			<p class="hint">Drag onto the canvas, or click to add at the centre.</p>
+
+			<div class="palette-item" draggable="true" data-kind="btype">
+				<span class="swatch swatch-btype"></span> B-type
+			</div>
+			<div class="palette-item" draggable="true" data-kind="bobject">
+				<span class="swatch swatch-bobject"></span> B-object
+			</div>
+			<div class="palette-item" draggable="true" data-kind="brelation">
+				<span class="swatch swatch-brelation"></span> B-relation
+			</div>
+			<div class="palette-item" draggable="true" data-kind="literal">
+				<span class="swatch swatch-literal"></span> Literal
+			</div>
+
+			<h2>Tools</h2>
+			<div class="tools">
+				<button type="button" id="tool-select" class="active">Select</button>
+				<button type="button" id="tool-connect">Connect</button>
+				<button type="button" id="delete">Delete</button>
+				<button type="button" id="fit">Fit</button>
+				<button type="button" id="clear">Clear</button>
+			</div>
+			<p class="hint">
+				Connect: click the source, then the target.<br>
+				Double-click a node or edge to rename it.<br>
+				Delete / Backspace removes the selection.
+			</p>
+		</aside>
+
+		<div id="cy"></div>
+	</div>
+
+	{asset 'editor.js'}
+{/block}

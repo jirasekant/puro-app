@@ -4,7 +4,7 @@ import nette from '@nette/vite-plugin';
 export default defineConfig({
 	plugins: [
 		nette({
-			entry: ['main.js', 'cyto.js'],
+			entry: ['main.js', 'cyto.js', 'editor.js'],
 		}),
 	],
 
